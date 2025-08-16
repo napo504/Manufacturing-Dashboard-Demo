@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "EhI1zG0STUsKoAulUr4/V5LHF0wUkDeiSFQ7V5EChpg=",
+  "Source": "AcmeManufacturingAPI",
+  "BasePath": "_content/AcmeManufacturingAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
